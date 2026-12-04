@@ -306,6 +306,24 @@ textarea {
   font-size: 16px;
 }
 
+.option-item-btn {
+  width: 100%;
+  cursor: pointer;
+  text-align: left;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .option-item-chevron {
   color: var(--muted);
   font-size: 22px;
